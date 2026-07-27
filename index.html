@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Colored Text</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <input class="input-long" id="input1"></input>
+
+        <div class="preview">
+            <p id="text">&nbsp;</p>
+        </div>
+
+        <span class="setting">HEX: </span><input class="input-short" id="hex" value="#FFFFFF"><br>
+        <span class="setting">R: </span><input value="255" class="input-short" id="r_text"><input type="range" value="255" min="0" max="255" id="r_range"><br>
+        <span class="setting">G: </span><input value="255" class="input-short" id="g_text"><input type="range" value="255" min="0" max="255" id="g_range"><br>
+        <span class="setting">B: </span><input value="255" class="input-short" id="b_text"><input type="range" value="255" min="0" max="255" id="b_range"><br>
+
+        <div class="color-preview" id="color_preview"></div>
+
+        <button id="setColor">Set Color</button>
+        <br>
+        <input id="input2">
+        <button id="copy">Copy</button>
+
+        <script src="script.js"></script>
+    </body>
+</html>

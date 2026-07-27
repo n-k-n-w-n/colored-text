@@ -1,0 +1,46 @@
+@font-face {
+    font-family: "PB2 Font";
+    src: url("font.ttf");
+}
+
+button {
+    margin-top: 4px;
+}
+
+.setting {
+    font-size: 20px;
+    font-family: monospace;
+}
+
+.input-long {
+    width: 400px;
+    font-size: 16px;
+}
+
+.input-short {
+    width: 64px;
+}
+
+.preview {
+    width: 800px;
+    margin-top: 4px;
+    padding: 8px;
+    background-color: #000;
+}
+
+p {
+    margin: 0px;
+}
+
+.color-preview {
+    width: 48px;
+    height: 48px;
+    margin-top: 4px;
+    border: 1px solid #444;
+}
+
+#text {
+    font-size: 22px;
+    font-family: "PB2 Font";
+    word-wrap: break-word;
+}
